@@ -1,0 +1,64 @@
+2026-11-29 23:12:48,940 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:12:49,708 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:12:50,299 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:12:51,619 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:12:52,034 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:12:52,546 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:12:53,161 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:12:53,605 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:12:54,174 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:12:54,803 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:12:55,413 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:12:55,898 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:12:56,292 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:12:56,958 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:12:57,666 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:12:58,392 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:12:59,042 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:12:59,756 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:00,434 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:00,796 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:01,372 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:02,191 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:02,997 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:03,436 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:04,085 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:04,635 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:05,251 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:05,495 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:05,820 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:06,274 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:06,989 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:07,379 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:07,896 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:08,426 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:09,139 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:09,530 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:10,188 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:10,785 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:11,489 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:12,056 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:12,484 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:12,923 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:13,571 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:14,194 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:14,681 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:15,186 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:15,793 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:16,057 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:16,463 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:17,023 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:17,633 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:17,980 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:18,239 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:18,862 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:19,376 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:19,624 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:19,815 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:20,302 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:21,019 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:21,305 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
+2026-11-29 23:13:21,590 | INFO | Processing alert for IP: 10.0.2.15
+2026-11-29 23:13:22,142 | INFO | AbuseIPDB | IP: 10.0.2.15 | Score: 0 | Country: None
+2026-11-29 23:13:22,756 | INFO | VirusTotal | IP: 10.0.2.15 | Not found or private IP (status 429)
+2026-11-29 23:13:23,081 | INFO | BLOCKED | IP: 10.0.2.15 | UFW rule added
