@@ -29,7 +29,7 @@ Ubuntu (Wazuh Manager, 10.0.2.4)
 ## Lab setup
 
 - **Ubuntu Server 22.04** — Wazuh Manager + Indexer + Dashboard (all-in-one)
-- **Kali Linux** — Wazuh agent + attacker machine (dual role, since my laptop only has 8GB RAM and couldn't run three full VMs comfortably)
+- **Kali Linux** — Wazuh agent + attacker machine 
 - Both VMs on a VirtualBox NAT Network so they could reach each other
 - Attack simulated with `hydra` doing an SSH brute-force against the Ubuntu box
 
