@@ -1,6 +1,6 @@
 # Wazuh-Based Automated Threat Response Pipeline
 
-A mini-SOAR (Security Orchestration, Automation and Response) pipeline I built as a final-year cybersecurity project. It detects SSH brute-force attacks using Wazuh, enriches the attacking IP with threat intelligence from AbuseIPDB and VirusTotal, and automatically blocks it using UFW if the threat score is high enough.
+A mini-SOAR (Security Orchestration, Automation and Response) pipeline. It detects SSH brute-force attacks using Wazuh, enriches the attacking IP with threat intelligence from AbuseIPDB and VirusTotal, and automatically blocks it using UFW if the threat score is high enough.
 
 ## Why I built this
 
